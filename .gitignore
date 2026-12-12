@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+data/
+prepared/
+*.npz
+*.zip
+raw_audit_run.json

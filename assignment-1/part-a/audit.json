@@ -1,0 +1,375 @@
+{
+  "shape": [
+    2830743,
+    79
+  ],
+  "columns": [
+    "Destination Port",
+    "Flow Duration",
+    "Total Fwd Packets",
+    "Total Backward Packets",
+    "Total Length of Fwd Packets",
+    "Total Length of Bwd Packets",
+    "Fwd Packet Length Max",
+    "Fwd Packet Length Min",
+    "Fwd Packet Length Mean",
+    "Fwd Packet Length Std",
+    "Bwd Packet Length Max",
+    "Bwd Packet Length Min",
+    "Bwd Packet Length Mean",
+    "Bwd Packet Length Std",
+    "Flow Bytes/s",
+    "Flow Packets/s",
+    "Flow IAT Mean",
+    "Flow IAT Std",
+    "Flow IAT Max",
+    "Flow IAT Min",
+    "Fwd IAT Total",
+    "Fwd IAT Mean",
+    "Fwd IAT Std",
+    "Fwd IAT Max",
+    "Fwd IAT Min",
+    "Bwd IAT Total",
+    "Bwd IAT Mean",
+    "Bwd IAT Std",
+    "Bwd IAT Max",
+    "Bwd IAT Min",
+    "Fwd PSH Flags",
+    "Bwd PSH Flags",
+    "Fwd URG Flags",
+    "Bwd URG Flags",
+    "Fwd Header Length",
+    "Bwd Header Length",
+    "Fwd Packets/s",
+    "Bwd Packets/s",
+    "Min Packet Length",
+    "Max Packet Length",
+    "Packet Length Mean",
+    "Packet Length Std",
+    "Packet Length Variance",
+    "FIN Flag Count",
+    "SYN Flag Count",
+    "RST Flag Count",
+    "PSH Flag Count",
+    "ACK Flag Count",
+    "URG Flag Count",
+    "CWE Flag Count",
+    "ECE Flag Count",
+    "Down/Up Ratio",
+    "Average Packet Size",
+    "Avg Fwd Segment Size",
+    "Avg Bwd Segment Size",
+    "Fwd Header Length [column 2]",
+    "Fwd Avg Bytes/Bulk",
+    "Fwd Avg Packets/Bulk",
+    "Fwd Avg Bulk Rate",
+    "Bwd Avg Bytes/Bulk",
+    "Bwd Avg Packets/Bulk",
+    "Bwd Avg Bulk Rate",
+    "Subflow Fwd Packets",
+    "Subflow Fwd Bytes",
+    "Subflow Bwd Packets",
+    "Subflow Bwd Bytes",
+    "Init_Win_bytes_forward",
+    "Init_Win_bytes_backward",
+    "act_data_pkt_fwd",
+    "min_seg_size_forward",
+    "Active Mean",
+    "Active Std",
+    "Active Max",
+    "Active Min",
+    "Idle Mean",
+    "Idle Std",
+    "Idle Max",
+    "Idle Min",
+    "Label"
+  ],
+  "repeated_raw_headers_by_file": {
+    "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv": {
+      "Fwd Header Length": 2
+    },
+    "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv": {
+      "Fwd Header Length": 2
+    },
+    "Friday-WorkingHours-Morning.pcap_ISCX.csv": {
+      "Fwd Header Length": 2
+    },
+    "Monday-WorkingHours.pcap_ISCX.csv": {
+      "Fwd Header Length": 2
+    },
+    "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv": {
+      "Fwd Header Length": 2
+    },
+    "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv": {
+      "Fwd Header Length": 2
+    },
+    "Tuesday-WorkingHours.pcap_ISCX.csv": {
+      "Fwd Header Length": 2
+    },
+    "Wednesday-workingHours.pcap_ISCX.csv": {
+      "Fwd Header Length": 2
+    }
+  },
+  "repeated_column_rows_differing_from_first": {
+    "Fwd Header Length [column 2]": 0
+  },
+  "identifier_like_columns_present": [
+    "Destination Port"
+  ],
+  "identifier_like_columns_absent": [
+    "Destination IP",
+    "Flow ID",
+    "Protocol",
+    "Source IP",
+    "Source Port",
+    "Timestamp"
+  ],
+  "files": {
+    "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv": {
+      "day": "Friday",
+      "split": "test",
+      "rows": 225745,
+      "labels": {
+        "BENIGN": 97718,
+        "DDoS": 128027
+      },
+      "headers_trimmed": 65
+    },
+    "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv": {
+      "day": "Friday",
+      "split": "test",
+      "rows": 286467,
+      "labels": {
+        "BENIGN": 127537,
+        "PortScan": 158930
+      },
+      "headers_trimmed": 65
+    },
+    "Friday-WorkingHours-Morning.pcap_ISCX.csv": {
+      "day": "Friday",
+      "split": "test",
+      "rows": 191033,
+      "labels": {
+        "BENIGN": 189067,
+        "Bot": 1966
+      },
+      "headers_trimmed": 65
+    },
+    "Monday-WorkingHours.pcap_ISCX.csv": {
+      "day": "Monday",
+      "split": "train",
+      "rows": 529918,
+      "labels": {
+        "BENIGN": 529918
+      },
+      "headers_trimmed": 65
+    },
+    "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv": {
+      "day": "Thursday",
+      "split": "validation",
+      "rows": 288602,
+      "labels": {
+        "BENIGN": 288566,
+        "Infiltration": 36
+      },
+      "headers_trimmed": 65
+    },
+    "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv": {
+      "day": "Thursday",
+      "split": "validation",
+      "rows": 170366,
+      "labels": {
+        "BENIGN": 168186,
+        "Web Attack – Brute Force": 1507,
+        "Web Attack – XSS": 652,
+        "Web Attack – Sql Injection": 21
+      },
+      "headers_trimmed": 65
+    },
+    "Tuesday-WorkingHours.pcap_ISCX.csv": {
+      "day": "Tuesday",
+      "split": "train",
+      "rows": 445909,
+      "labels": {
+        "BENIGN": 432074,
+        "FTP-Patator": 7938,
+        "SSH-Patator": 5897
+      },
+      "headers_trimmed": 65
+    },
+    "Wednesday-workingHours.pcap_ISCX.csv": {
+      "day": "Wednesday",
+      "split": "train",
+      "rows": 692703,
+      "labels": {
+        "BENIGN": 440031,
+        "DoS slowloris": 5796,
+        "DoS Slowhttptest": 5499,
+        "DoS Hulk": 231073,
+        "DoS GoldenEye": 10293,
+        "Heartbleed": 11
+      },
+      "headers_trimmed": 65
+    }
+  },
+  "proposed_split": {
+    "train": {
+      "days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday"
+      ],
+      "rows": 1668530,
+      "percent_of_rows": 58.9432,
+      "attack_percent": 15.9726,
+      "labels": {
+        "BENIGN": 1402023,
+        "FTP-Patator": 7938,
+        "SSH-Patator": 5897,
+        "DoS slowloris": 5796,
+        "DoS Slowhttptest": 5499,
+        "DoS Hulk": 231073,
+        "DoS GoldenEye": 10293,
+        "Heartbleed": 11
+      }
+    },
+    "validation": {
+      "days": [
+        "Thursday"
+      ],
+      "rows": 458968,
+      "percent_of_rows": 16.2137,
+      "attack_percent": 0.4828,
+      "labels": {
+        "BENIGN": 456752,
+        "Infiltration": 36,
+        "Web Attack – Brute Force": 1507,
+        "Web Attack – XSS": 652,
+        "Web Attack – Sql Injection": 21
+      }
+    },
+    "test": {
+      "days": [
+        "Friday"
+      ],
+      "rows": 703245,
+      "percent_of_rows": 24.8431,
+      "attack_percent": 41.0843,
+      "labels": {
+        "BENIGN": 414322,
+        "DDoS": 128027,
+        "PortScan": 158930,
+        "Bot": 1966
+      }
+    }
+  },
+  "chronological_options_with_both_binary_classes": [
+    {
+      "days_train_validation_test": [
+        [
+          "Monday",
+          "Tuesday",
+          "Wednesday"
+        ],
+        [
+          "Thursday"
+        ],
+        [
+          "Friday"
+        ]
+      ],
+      "percent_train_validation_test": [
+        58.9432,
+        16.2137,
+        24.8431
+      ],
+      "total_percentage_point_error": 22.1136
+    },
+    {
+      "days_train_validation_test": [
+        [
+          "Monday",
+          "Tuesday"
+        ],
+        [
+          "Wednesday"
+        ],
+        [
+          "Thursday",
+          "Friday"
+        ]
+      ],
+      "percent_train_validation_test": [
+        34.4725,
+        24.4707,
+        41.0568
+      ],
+      "total_percentage_point_error": 71.0551
+    },
+    {
+      "days_train_validation_test": [
+        [
+          "Monday",
+          "Tuesday"
+        ],
+        [
+          "Wednesday",
+          "Thursday"
+        ],
+        [
+          "Friday"
+        ]
+      ],
+      "percent_train_validation_test": [
+        34.4725,
+        40.6844,
+        24.8431
+      ],
+      "total_percentage_point_error": 71.0551
+    }
+  ],
+  "exact_70_15_15_subset_target_counts_before_cleaning": {
+    "train": 1668520,
+    "validation": 357540,
+    "test": 357540
+  },
+  "capture_day_overlap": {
+    "train/validation": [],
+    "train/test": [],
+    "validation/test": []
+  },
+  "cross_split_distinct_predictor_hashes": {
+    "train/validation": 22403,
+    "train/test": 23061,
+    "validation/test": 17003
+  },
+  "predictor_hash_audit_excluded_columns": [
+    "Destination Port",
+    "Label"
+  ],
+  "duplicate_rows_beyond_first_by_hash": 308381,
+  "missing_by_column": {
+    "Flow Bytes/s": 1358
+  },
+  "positive_inf_by_column": {
+    "Flow Bytes/s": 1509,
+    "Flow Packets/s": 2867
+  },
+  "negative_inf_by_column": {},
+  "constant_among_finite_values": [
+    "Bwd PSH Flags",
+    "Bwd URG Flags",
+    "Fwd Avg Bytes/Bulk",
+    "Fwd Avg Packets/Bulk",
+    "Fwd Avg Bulk Rate",
+    "Bwd Avg Bytes/Bulk",
+    "Bwd Avg Packets/Bulk",
+    "Bwd Avg Bulk Rate"
+  ],
+  "nonconstant_at_least_99_9_percent_zero_among_finite": [
+    "Fwd URG Flags",
+    "RST Flag Count",
+    "CWE Flag Count",
+    "ECE Flag Count"
+  ]
+}
